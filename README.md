@@ -1,18 +1,21 @@
 # vr-oshima
-日本語のREADMEはこちらです: [README.ja.md](README.ja.md)
 
-A VR environment showcasing the island of Oshima.
+雄島
 
-## Demo
-The demo is available at https://code4fukui.github.io/vr-oshima/
+**Live demo**: https://code4fukui.github.io/vr-oshima/
 
-## Features
-- 3D model of the Oshima island
-- Teleportation controls for navigation
-- Ambient lighting
+## Technology Stack
 
-## Usage
-The project can be run locally by opening the `index.html` file in a web browser.
+
+## Installation & Setup
+
+No build step required. Clone the repository and open `index.html` in a browser,
+or visit the live demo at https://code4fukui.github.io/vr-oshima/
+
+## Contributing
+
+Contributions are welcome. Please open an issue or pull request on GitHub.
 
 ## License
-This project is licensed under the [MIT License](LICENSE).
+
+MIT License. See [LICENSE](./LICENSE) for details.
